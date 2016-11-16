@@ -2,11 +2,12 @@ Welcome to the monogame_project wiki!
 
 ## Checklist
 
-[]Player class implementation
-[]Gem class implementation
-[]Hazard implementation
-[]Game logic
-[]Victory/Failure conditions
+
+* []Player class implementation
+* []Gem class implementation
+* []Hazard implementation
+* []Game logic
+* []Victory/Failure conditions
 
 
 Classes
